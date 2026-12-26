@@ -1,0 +1,19 @@
+cat > .gitignore <<'EOF'
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+logs/
+airflow/logs/*
+data/raw/*
+data/processed/*
+data/archive/*
+node_modules/
+dist/
+build/
+.DS_Store
+EOF
